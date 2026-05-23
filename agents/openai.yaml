@@ -1,0 +1,4 @@
+interface:
+  display_name: "Android Scrcpy Wi-Fi"
+  short_description: "ADB Wi-Fi, scrcpy, and ScrcpyGUI repair"
+  default_prompt: "Use $android-scrcpy-wifi to connect, repair, or extend Android ADB Wi-Fi, scrcpy, and ScrcpyGUI workflows."
